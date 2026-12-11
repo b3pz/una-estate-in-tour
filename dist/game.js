@@ -1174,6 +1174,7 @@ function puzzleSolved(c) {
  const first = !state.puzzles.includes(c.id);
  if (first) {
   state.puzzles.push(c.id);
+  window.b3pzChallenge?.(c.id);
   state.xp += 25;
  }
  save();
